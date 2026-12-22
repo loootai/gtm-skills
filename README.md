@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/hero.png" alt="gtm-skills: 15 GTM workflows as agent skills, built on looot" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="gtm-skills: 20 GTM workflows as agent skills, built on looot" width="100%"></p>
 
 # gtm-skills
 
 [![License](https://img.shields.io/github/license/loootai/gtm-skills)](LICENSE) [![Release](https://img.shields.io/github/v/release/loootai/gtm-skills)](https://github.com/loootai/gtm-skills/releases) [![Docs](https://img.shields.io/badge/docs-docs.looot.ai-12A06A)](https://docs.looot.ai)
 
-15 agent skills for go-to-market work: account research, lookalike lists, job-change and hiring signals, tech-stack segments, competitor SERP and ad watches, local prospect lists, inbound enrichment and list hygiene. Each skill is a multi-step workflow with the exact data jobs it runs, the price of every step, a quote-before-run rule and a fixed output format.
+20 agent skills for go-to-market work: account research, lookalike lists, job-change and hiring signals, tech-stack segments, competitor SERP and ad watches, local prospect lists, inbound enrichment and list hygiene. Each skill is a multi-step workflow with the exact data jobs it runs, a quote-before-run rule and a fixed output format.
 
 The data comes from [looot](https://looot.ai): one key and one prepaid balance for 2,500+ data API endpoints from 90+ providers. The agent sees the price before it runs and pays per call. A failed call costs nothing. No seat, no subscription, top up from $5.
 
@@ -50,6 +50,7 @@ Prices are the cheapest live provider in the public looot catalog on 2026-10-08 
 
 - `SKILL.md` with `name` (equal to the folder) and a `description` that lists the phrases that should trigger it.
 - A steps table: looot job id, input, price on 2026-10-08. Job ids are run as `job:<id>` with `fallback`, so looot tries the next provider when one misses, inside one cost cap.
+- The five recipe skills (the ones with "quoted before each run" above) list no price; they read the live price with `inspect` before quoting.
 - A quote-before-run rule: count the runs, multiply by the prices, tell the user the total and the balance, wait for a yes, and an explicit yes above 100 runs. Every run carries `fallback.maxCostUsd`.
 - Stable idempotency keys per row and step, so a retry never pays twice.
 - A fixed output format (CSV columns or a markdown template) and stop rules: two failures, stop and report.
