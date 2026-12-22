@@ -40,6 +40,11 @@ Prices are the cheapest live provider in the public looot catalog on 2026-10-08 
 | `gtm-post-engagers-to-leads` | People who reacted to or commented on a LinkedIn post, filtered by ICP | ~$0.015 per 300 engagers |
 | `gtm-personalized-first-lines` | One opener per lead that cites a real, recent, linked fact | ~$0.003 to $0.006 per lead |
 | `gtm-account-signal-digest` | Weekly news, hiring and page changes across a watchlist | ~$0.20 to $0.40 per 100 accounts a week |
+| `gtm-build-a-clay-style-table` | Fills a table of target companies with domain, headcount, tech stack and CEO email. Your agent needs another tool for a grid UI | quoted before each run |
+| `gtm-engineer-sourcing-list` | Finds engineers by skill and city and lists current employer, title and public profile link as a sourcing list | quoted before each run |
+| `gtm-market-map-of-a-category` | Lists the companies in one category with domain, founding year, headcount and a one-line description, grouped by segment | quoted before each run |
+| `gtm-outreach-agent` | Finds leads, gets their emails and writes an opener from a recent post. Your agent needs another tool for sending email | quoted before each run |
+| `gtm-product-hunt-launch-tracker` | Lists the top Product Hunt launches in a category each day by votes, with maker, tagline and link | quoted before each run |
 
 ## How every skill is built
 
