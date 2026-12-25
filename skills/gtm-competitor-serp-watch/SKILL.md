@@ -24,9 +24,9 @@ Prices are the cheapest live provider in the public looot catalog on 2026-10-08.
 |---|---|---|---|
 | 1 | `google.serp.organic` | `query`, plus `gl` and `hl` | from $0.0009 per call |
 | 2 | `google.serp.ai-mode` | `query` | from $0.002 per call |
-| 3 (optional) | `search.chatgpt` | `query` | from $0.004 per call |
+| 3 (optional) | `search.chatgpt.answer` | `prompt` (the keyword) and `country` (required, two letters, for example `US`) | at most $0.0088 per call (live catalog, 2026-12-22) |
 
-Expected total: about $0.003 per keyword, $0.15 for 50 keywords, with the optional ChatGPT check about $0.35.
+Expected total: about $0.003 per keyword, $0.15 for 50 keywords; with the optional ChatGPT check, at most about $0.012 per keyword, $0.60 for 50 keywords.
 
 ## Quote before you run
 
